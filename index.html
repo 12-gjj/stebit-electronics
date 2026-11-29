@@ -1,23 +1,178 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stebit Electronics | Smart Tech, Simple Shopping</title>
-<meta name="description" content="Browse smartphones and electronics at Stebit Electronics. Contact us to order. We source products on request.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>Stebit Electronics | Phones & Electronics</title>
+<meta name="description" content="Shop phones, computers, TVs, home appliances and electronics at Stebit Electronics. Contact us on WhatsApp for prices and delivery.">
 <style>
-:root{--navy:#090d14;--blue:#1769ff;--paper:#f4f7fb;--muted:#667085;--line:#e5eaf1}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--paper);color:#101828}header{background:var(--navy);color:white;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}brand{font-weight:850;font-size:1.15rem}header a{color:#d8e5ff;text-decoration:none}.hero{padding:50px 5% 40px;background:linear-gradient(125deg,#101b2c,#153b7a);color:white}.hero h1{font-size:clamp(2rem,7vw,3.5rem);line-height:1.05;margin:0 0 12px}.hero p{max-width:640px;color:#d9e5ff;font-size:1.05rem}.button{display:inline-block;background:var(--blue);color:white;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:700;margin-top:12px}.wrap{padding:28px 5%;max-width:1200px;margin:auto}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}.section-head p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 5px 18px #0b1b3310}.art{height:160px;display:grid;place-items:center;background:linear-gradient(145deg,#e8efff,#f8fbff);font-size:4rem}.card-content{padding:16px}.card h3{margin:0 0 6px}.card p{color:var(--muted);font-size:.92rem;min-height:44px}.price{font-weight:800;font-size:1.15rem;color:#153b7a}.small{font-size:.8rem;color:var(--muted)}.card button{border:0;background:var(--navy);color:white;padding:10px 14px;border-radius:10px;font-weight:700;width:100%;cursor:pointer}.notice{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:24px}.foot{background:var(--navy);color:#d7e0ee;padding:26px 5%;text-align:center}.foot a{color:#b9d0ff}.search{padding:10px 14px;border:1px solid var(--line);border-radius:10px;width:min(100%,320px)}
-</style></head>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f5f7fb;color:#172033;line-height:1.6}
+header{background:#101827;color:white;padding:17px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:800;letter-spacing:.3px}
+.logo span{color:#f5b82e}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#f5b82e}
+.hero{background:linear-gradient(120deg,#101827,#193d65);color:white;padding:65px 7%;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.hero-content{max-width:600px}
+.eyebrow{color:#f5b82e;font-weight:bold;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(34px,6vw,55px);line-height:1.12;margin:15px 0}
+.hero p{color:#d7e1ef;font-size:17px;max-width:520px}
+.hero-art{font-size:100px;background:#ffffff14;border:1px solid #ffffff30;border-radius:25px;padding:30px}
+.btn{display:inline-block;background:#f5b82e;color:#101827;text-decoration:none;font-weight:bold;padding:13px 22px;border-radius:7px;margin-top:23px}
+.btn:hover{background:#ffd36b}
+section{padding:48px 6%}
+.section-title{text-align:center;margin-bottom:28px}
+.section-title h2{font-size:29px;color:#101827}
+.section-title p{color:#687386;margin-top:6px}
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:15px}
+.category{background:white;padding:22px 12px;text-align:center;border-radius:12px;box-shadow:0 3px 15px #1720330c}
+.category .emoji{font-size:35px}
+.category h3{font-size:15px;margin-top:8px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.product{background:white;border-radius:13px;overflow:hidden;box-shadow:0 4px 18px #17203312}
+.product-art{height:145px;background:linear-gradient(135deg,#e8eef7,#d7e4f5);display:grid;place-items:center;font-size:65px}
+.product-info{padding:18px}
+.product-info h3{font-size:17px}
+.product-info p{color:#687386;font-size:14px;margin:7px 0}
+.product-info a{color:#153e70;font-weight:bold;text-decoration:none}
+.note{background:#fff8e6;border-left:4px solid #f5b82e;padding:15px;margin-top:22px;border-radius:5px;color:#55451e}
+.about{background:white}
+.about-inner{max-width:850px;margin:auto;text-align:center}
+.about-inner p{color:#596579;margin-top:12px}
+.contact{background:#101827;color:white;text-align:center}
+.contact h2{font-size:29px}
+.contact p{color:#d7e1ef;margin-top:10px}
+.contact .btn{margin:10px}
+footer{background:#0b1220;color:#b9c4d4;text-align:center;padding:22px;font-size:13px}
+.whatsapp{position:fixed;right:18px;bottom:18px;background:#20bd5a;color:white;text-decoration:none;border-radius:30px;padding:13px 18px;font-weight:bold;box-shadow:0 4px 15px #0003;z-index:10}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center;gap:13px}.hero{padding:45px 7%}.hero-art{font-size:65px;padding:18px}section{padding:38px 5%}}
+</style>
+</head>
 <body>
-<header><brand>⚡ STEBIT ELECTRONICS</brand><nav><a href="#catalog">Shop catalogue</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></nav></header>
-<section class="hero"><h1>Smart tech.<br>Simple shopping.</h1><p>Explore smartphones and everyday electronics. Tell us what you're looking for and we'll check availability, price and delivery options before you order.</p><a class="button" href="#catalog">Browse catalogue</a></section>
-<main class="wrap" id="catalog"><div class="section-head"><div><h2>Explore our catalogue</h2><p>Items shown are catalogue examples—availability and final prices must be confirmed before purchase.</p></div><input id="search" class="search" placeholder="Search products…" aria-label="Search products"></div><div class="grid" id="products"></div>
-<div class="notice"><strong>How ordering works</strong><p>1. Ask us for current availability and a confirmed total price. 2. We confirm supplier, delivery estimate and payment arrangements. 3. Only place your order after details are confirmed.</p><p class="small">We are a sourcing/dropshipping store. Supplier delivery, warranty and returns vary by item and destination. We do not claim these example items are in stock.</p></div></main>
-<section class="wrap" id="contact"><h2>Contact Stebit Electronics</h2><p>Request a phone or gadget by brand, model and budget.</p><p><strong>WhatsApp:
-</strong> <a href="https://wa.me/+256773202196">
-  Chat with us on WhatsApp
-</a>.</p><button class="button" onclick="alert('WhatsApp ordering is not activated yet. Please add your business WhatsApp number to the website first.')">Request an item</button></section>
-<footer class="foot">© <span id="year"></span> Stebit Electronics · Online catalogue<br><span class="small">Customer orders and supplier availability must be confirmed.</span></footer>
-<script>
-const items=[{name:'Samsung Smartphones',icon:'📱',desc:'Browse Galaxy models. Request model, memory and colour.',price:'Request a quote',category:'phones'},{name:'Apple iPhone',icon:'🍎',desc:'Ask about iPhone models and condition (new or refurbished).',price:'Request a quote',category:'phones'},{name:'Tecno Smartphones',icon:'📲',desc:'Spark, Camon and Pop models—availability on request.',price:'Request a quote',category:'phones'},{name:'Infinix Smartphones',icon:'📱',desc:'Hot, Note and Smart series. Confirm exact specs first.',price:'Request a quote',category:'phones'},{name:'Xiaomi & Redmi',icon:'📳',desc:'Redmi and Xiaomi devices. Ask for a model-specific quote.',price:'Request a quote',category:'phones'},{name:'Phone Accessories',icon:'🔌',desc:'Chargers, cables, cases and screen protection.',price:'Request a quote',category:'accessories'},{name:'Audio & Speakers',icon:'🎧',desc:'Earbuds, headphones and Bluetooth speakers.',price:'Request a quote',category:'audio'},{name:'Smart Watches',icon:'⌚',desc:'Smart watches and fitness bands.',price:'Request a quote',category:'wearables'},{name:'Computer Accessories',icon:'💻',desc:'Mouse, laptop stands, hubs and useful peripherals.',price:'Request a quote',category:'computers'}];
-const products=document.getElementById('products');function draw(q=''){products.innerHTML='';items.filter(x=>(x.name+' '+x.desc).toLowerCase().includes(q.toLowerCase())).forEach(x=>{const c=document.createElement('article');c.className='card';c.innerHTML=`<div class="art">${x.icon}</div><div class="card-content"><h3>${x.name}</h3><p>${x.desc}</p><div class="price">${x.price}</div><button type="button" onclick="alert('Please contact Stebit Electronics to confirm model, availability, delivery and price before ordering.')">Enquire</button></div>`;products.appendChild(c)})}document.getElementById('search').addEventListener('input',e=>draw(e.target.value));draw();document.getElementById('year').textContent=new Date().getFullYear();
-</script></body></html>
+
+<header>
+  <div class="logo">STEBIT <span>ELECTRONICS</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">Your trusted electronics store</div>
+    <h1>Technology for a better everyday life.</h1>
+    <p>Discover phones, computers, televisions, home appliances and accessories. Contact us to check product availability, prices and delivery options.</p>
+    <a class="btn" href="https://wa.me/256773202196?text=Hello%20Stebit%20Electronics%2C%20I%20would%20like%20to%20see%20your%20products." target="_blank">Explore Products</a>
+  </div>
+  <div class="hero-art">📱 💻</div>
+</section>
+
+<section id="categories">
+  <div class="section-title">
+    <h2>Shop by Category</h2>
+    <p>Explore our electronics categories</p>
+  </div>
+  <div class="categories">
+    <div class="category"><div class="emoji">📱</div><h3>Smartphones</h3></div>
+    <div class="category"><div class="emoji">💻</div><h3>Laptops</h3></div>
+    <div class="category"><div class="emoji">📺</div><h3>Televisions</h3></div>
+    <div class="category"><div class="emoji">🧊</div><h3>Home Appliances</h3></div>
+    <div class="category"><div class="emoji">🎧</div><h3>Accessories</h3></div>
+    <div class="category"><div class="emoji">⌚</div><h3>Smart Watches</h3></div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="section-title">
+    <h2>Our Product Collections</h2>
+    <p>Ask us about current models, prices and availability.</p>
+  </div>
+  <div class="products">
+    <article class="product">
+      <div class="product-art">📱</div>
+      <div class="product-info">
+        <h3>Smartphones</h3>
+        <p>Samsung and other smartphone brands. Ask about available models.</p>
+        <a href="https://wa.me/256773202196?text=Hello%2C%20I%20am%20interested%20in%20smartphones." target="_blank">Enquire on WhatsApp →</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="product-art">💻</div>
+      <div class="product-info">
+        <h3>Laptops & Computers</h3>
+        <p>Explore laptops and computer accessories for work and study.</p>
+        <a href="https://wa.me/256773202196?text=Hello%2C%20I%20am%20interested%20in%20laptops." target="_blank">Enquire on WhatsApp →</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="product-art">📺</div>
+      <div class="product-info">
+        <h3>TVs & Entertainment</h3>
+        <p>Ask us about televisions and home entertainment products.</p>
+        <a href="https://wa.me/256773202196?text=Hello%2C%20I%20am%20interested%20in%20televisions." target="_blank">Enquire on WhatsApp →</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="product-art">🧺</div>
+      <div class="product-info">
+        <h3>Home Appliances</h3>
+        <p>Explore appliances for your home and everyday needs.</p>
+        <a href="https://wa.me/256773202196?text=Hello%2C%20I%20am%20interested%20in%20home%20appliances." target="_blank">Enquire on WhatsApp →</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="product-art">🎧</div>
+      <div class="product-info">
+        <h3>Electronics Accessories</h3>
+        <p>Discover chargers, earphones, cables and other accessories.</p>
+        <a href="https://wa.me/256773202196?text=Hello%2C%20I%20am%20interested%20in%20electronics%20accessories." target="_blank">Enquire on WhatsApp →</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="product-art">⌚</div>
+      <div class="product-info">
+        <h3>Smart Watches</h3>
+        <p>Ask about smart watches and wearable technology.</p>
+        <a href="https://wa.me/256773202196?text=Hello%2C%20I%20am%20interested%20in%20smart%20watches." target="_blank">Enquire on WhatsApp →</a>
+      </div>
+    </article>
+  </div>
+  <div class="note">Product availability and prices may change. Contact Stebit Electronics to confirm details before ordering.</div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="section-title"><h2>About Stebit Electronics</h2></div>
+    <p>Stebit Electronics is committed to helping customers discover electronics and technology products for everyday life. We aim to provide helpful service, clear product information and convenient ordering.</p>
+    <p><strong>Our promise:</strong> The best service you can trust.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Need help choosing a product?</h2>
+  <p>Contact us for product enquiries, prices, availability and delivery information.</p>
+  <a class="btn" href="https://wa.me/256773202196?text=Hello%20Stebit%20Electronics%2C%20I%20need%20help." target="_blank">Chat on WhatsApp</a>
+  <p>Phone / WhatsApp: +256 773 202196</p>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 Stebit Electronics. All rights reserved.</p>
+  <p>The best service you can trust.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/256773202196" target="_blank">WhatsApp Us</a>
+
+</body>
+</html>
+
